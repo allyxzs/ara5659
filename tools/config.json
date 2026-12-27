@@ -1,0 +1,33 @@
+{
+ "n": 5659,
+ "name": "Kitchen Safety Curator",
+ "function": "kitchen safety curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#ef476f",
+ "layout": "wave",
+ "port": 56590,
+ "defaults": [
+  32.0,
+  8.0,
+  2.0,
+  7.0
+ ],
+ "result": [
+  24.0,
+  3.43,
+  22.0,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (kitchen safety habits)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M28 52 h64 l-6 44 H34 Z M22 52 h76 M60 52 V34 M44 34 h32\" fill=\"none\" stroke=\"#ef476f\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M46 74 h28\" stroke=\"#ef476f\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
